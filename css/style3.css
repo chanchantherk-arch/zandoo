@@ -1,0 +1,230 @@
+*{
+padding:0;
+margin: 0;
+box-sizing: border-box;
+}
+/* :root{
+
+} */
+html{
+    font-size:62.5%;
+}
+body{
+    font-size: 15px;
+    font-family: "gf_Lato variant0", Tofu;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+ul{
+    list-style-type: none;
+}
+.navigation{
+    width: 100%;
+    display: flex;
+    /* position: sticky; */
+    /* background-color: aqua; */
+}
+.nav-bar{
+    display: flex;
+}
+.nav-left{
+    width: 350px;
+    /* background-color: blue; */
+}
+.nav-center{
+    display: flex;
+    width: 320px;
+    /* background-color: bisque; */
+}
+.nav-center > img {
+    margin-top: 6px;
+    width: 70px;
+    height: 30px;
+    align-items:right;
+
+}
+.nav-right{
+    width:560px;
+    /* background-color: brown; */
+    display: flex;
+}
+.list-nav{
+    display: flex;
+    gap: 5px;
+    /* border-radius: 5px; */
+
+}
+.list-nav > li {
+    padding: 10px 15px;
+    /* background-color: cornflowerblue; */
+    border-radius: 5px;
+}
+/* .contianer{
+    width: 1200px;
+    /* height: 1000px; */
+    /* background-color: antiquewhite; */
+    /* margin: auto;?\ */
+/* } */ 
+.contianer-width{
+    width: 1200px;
+    height: 600px;
+    /* background-color: antiquewhite; */
+    margin: auto;
+}
+/* .contianer-width{
+    width: 1000;
+    
+
+} */
+.nav-right{
+    display: flex;
+    align-items: center;
+}
+.search-box{
+    height: 35px;
+    border: 2px solid blueviolet;
+    padding: 0 8px;
+    border-radius: 5px;
+    display: flex;   
+    align-items: center;
+}
+.sesarch-box > input{
+    height: 100%;
+    border: none;
+    outline: none;
+    padding-left: 8px;
+    color:blue;
+    width: 130px;
+}
+.search-box>input:focus{
+    outline: none;
+}
+.nav-right > .list-nav>li{
+    display: flex;
+    align-items: center;
+}
+.nav-right > .list-nav > li > a > i{
+    font-size: 20px;
+}
+.brand{
+    margin-top: 10px;
+    height: 150px;
+    /* background-color: aqua; */
+    display: flex;
+}
+.logo-brand{
+    width: 210px;
+    height: 150px;
+    /* background-color: antiquewhite; */
+    padding: 30px;
+}
+.logo-brand > img {
+    width: 100%;
+    height: 100%;
+}
+.img{
+    display: flex;
+    gap: 20px;
+    /* background-color: aquamarine; */
+}
+.img > img {
+    width: 387px;
+    height: 400px;
+    /* background-color: aqua; */
+    
+}
+.outfit{
+    margin-top: 20px;
+    /* background-color: aqua; */
+    display: flex;
+    gap: 20px;
+
+}
+.top{
+    width: 50%;
+    height: 550px;
+    /* background-color: rgb(229, 229, 221); */
+}
+.top > img {
+    width: 100%;
+    height: 100%;
+}
+.list-nav >li {
+    height: 100%;
+    padding: 0 15px;
+    border-radius: 5px;
+    transition: background-color cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+.text-container{
+    display: flex;
+    margin-top: 0px;
+    /* background-color: aqua; */
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30px;
+    height: 30px ;
+    width: 1200px;
+}
+.text-container >span{
+    font-size: 25px;
+    font-weight: bold;
+    padding: 0 5px;
+}
+.text-container>a{
+    font-size: 15px;
+}
+.card{
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    background-color: aqua;
+    height: 500px;
+}
+.div1{
+    width: 24%;
+    height: 100%;
+    background-color: brown;
+    margin-top: 0px;
+    gap: 20px;
+    display: flex;
+}
+.div1 > img{
+    width: 100%;
+    height: 85%;
+}
+.text {
+    text-align: left;
+    font-size: 18px;
+   
+}
+.text >span:first-child>span:first-child{
+     color:rgb(36, 29, 29);
+}
+.text> span:last-child{
+    align-items: right;
+    color: rgb(225, 197, 9);
+}
+.img{
+    /* background-color: bisque; */
+    position: relative;
+    /* width: 100%; */
+    /* height:88%; */
+}
+.txt-dis{
+    background-color: rgb(255, 0, 0);
+    position: absolute;
+    display: block;
+    top: 10px;
+    left: 15px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: rgb(33, 32, 32);
+}
+.text-zando{
+    position: absolute;
+    bottom: 20px;
+    right: -10px;
+    transform: rotate(-90deg);
+}

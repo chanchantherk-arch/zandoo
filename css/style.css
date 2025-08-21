@@ -1,0 +1,20 @@
+/* h1{
+    color: blueviolet;
+} */
+/* body{
+    background-image: url(../../../AI/Artwork/photo_2025-06-30_21-16-57\ \(2\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+div {
+  width: 500px;
+  height: 300px;
+  padding: 50px;
+  /* background-color: beige; */
+}
+.box1 {
+  background-color: blue;
+}
+.box2 {
+  background-color: blueviolet;
+}

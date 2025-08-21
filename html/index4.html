@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>zendo</title>
+    <link rel="stylesheet" href="../css/style3.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+    html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    
+
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .autoplay-progress {
+      position: absolute;
+      right: 16px;
+      bottom: 16px;
+      z-index: 10;
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: var(--swiper-theme-color);
+    }
+
+    .autoplay-progress svg {
+      --progress: 0;
+      position: absolute;
+      left: 0;
+      top: 0px;
+      z-index: 10;
+      width: 100%;
+      height: 100%;
+      stroke-width: 4px;
+      stroke: var(--swiper-theme-color);
+      fill: none;
+      stroke-dashoffset: calc(125.6px * (1 - var(--progress)));
+      stroke-dasharray: 125.6;
+      transform: rotate(-90deg);
+    }
+  </style>
+
+  </head>
+  <body>
+    <nav class="navigation">
+      <div class="nav-bar">
+        <div class="nav-left">
+          <ul class="list-nav">
+            <li>
+              <a href="#">Women</a>
+            </li>
+            <li>
+              <a href="#">Men</a>
+            </li>
+            <li>
+              <a href="#">Girls</a>
+            </li>
+            <li>
+              <a href="#">Boys</a>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-center">
+          <img src="https://zandokh.com/images/ZANDO-NEW-LOGO-2025.png" alt="">
+        </div>
+      
+    </div>
+    <div class="nav-right">
+      <ul class="list-nav">
+        <li>
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="searching..." />
+          </div>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa-solid fa-heat"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#">LOGIN </a>
+        </li>
+        <li>
+          <a href="#">REGISTER </a>
+        </li>
+      </ul>
+    </div>
+    </nav>
+
+    <section class="contianer-width">
+      <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/July/Extra%2050/28.07/update/70OFFSALE_Main%20(2160x1066).jpg?fbclid=IwY2xjawMA-t1leHRuA2FlbQIxMABicmlkETFnM0tUdzNmeEVTMDhaQlhoAR6cAHLWa53WP4GjYbkPSMNJd22T0Oc6A5300eVa8hU3yBUUI1z3Tt4cQfKigA_aem_uyakLzwiTUgnyqaHfLls6A" alt=""></div>
+      <div class="swiper-slide"><img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/July/Extra%2050/28.07/update/50OFF_Main%20(2160x1066).jpg?fbclid=IwY2xjawMA-wJleHRuA2FlbQIxMABicmlkETFnM0tUdzNmeEVTMDhaQlhoAR4pDamC6gcIkQwxB5-5ji3_HcNXFBle3uof7LMCUr9plb0AWfnEgh8A5ysxXQ_aem_S_6a9uDw5m0nl3iPj9sBwA" alt=""></div>
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+    <div class="autoplay-progress">
+      <svg viewBox="0 0 48 48">
+        <circle cx="24" cy="24" r="20"></circle>
+      </svg>
+      <span></span>
+    </div>
+  </div>
+    </section>
+
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    const progressCircle = document.querySelector(".autoplay-progress svg");
+    const progressContent = document.querySelector(".autoplay-progress span");
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      centeredSlides: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev"
+      },
+      on: {
+        autoplayTimeLeft(s, time, progress) {
+          progressCircle.style.setProperty("--progress", 1 - progress);
+          progressContent.textContent = `${Math.ceil(time / 1000)}s`;
+        }
+      }
+    });
+  </script>
+
+  <article class="contianer-width brand">
+    <div class="logo-brand">
+      <img src="https://zandokh.com/image/catalog/logo/zando/ZandoNoBorder.jpg" alt="">
+    </div>
+    <div class="logo-brand">
+      <img src="https://zandokh.com/image/catalog/logo/ten11/Ten11NoBorder.jpg" alt="">
+    </div>
+    <div class="logo-brand">
+      <img src="https://zandokh.com/image/catalog/logo/gatoni/gatoni-logo.png" alt="">
+    </div>
+    <div class="logo-brand">
+      <img src="https://zandokh.com/image/catalog/logo/Routine/RoutineNoBorder.jpg" alt="">
+    </div>
+    <div class="logo-brand">
+      <img src="https://zandokh.com/image/catalog/logo/361/361NoBorder.jpg" alt="">
+    </div>
+    <div class="logo-brand">
+      <img src="https://zandokh.com/image/catalog/logo/sisburma/2025-07-22%2012.02.25.jpg" alt="">
+    </div>
+  </article>
+  <div class="img ">
+    <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/July/3.jpg" alt="">
+    <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/July/1.jpg" alt="">
+    <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/July/2.jpg" alt="">
+  </div>
+
+  <article class="outfit contianer-width">
+    <div class="top">
+      <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/July/4.jpg" alt="">
+    </div>
+    <div class="top">
+      <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/July/5.jpg" alt="">
+    </div>
+  </article>
+  <div >
+    <div class="text-container">
+      <span>
+          ZANDO 10 Years, Infinite Style ✨
+          
+      </span>
+      <a href="#">Shop more</a>
+    </div>
+  </div>
+  <article class="card contianer-width">
+    <div class="div1 text img">
+      <span class="txt-dis">30%</span>
+      <img src="https://zandokh.com/image/cache/catalog/products/2024-09/2122406696/T-Shirt%20(8)-cr-450x672.jpg" alt="">
+      <div class="text">
+        <span>
+          <span>US $5.88US</span>
+           <s>$19.59</s><br>
+          Running T-Shirt</span>
+          <span>
+            heart
+        </span>
+      </div>
+    </div>
+    <div class="div1 img">
+      <span class="txt-dis">30%</span>
+      <img src="https://zandokh.com/image/cache/catalog/products/2024-05/2122403357/Jean%20(3)-cr-450x672.jpg" alt="">
+      <div class="text">
+        <span>
+          US $7.08US 
+        </span> 
+        <s>$23.59</s><br>Loose Fit Jeans
+        </div>
+    </div>
+    </div>
+    <div class="div1 img">
+      <span class="txt-dis">30%</span>
+      <img src="https://zandokh.com/image/cache/catalog/products/2023-12/4122309124/Model/Oversized-Cargo-Shirt%20(1)-cr-450x672.jpg" alt="">
+      <div class="text">
+        <span>
+          US $11.28US
+        </span> 
+        <s> $37.59</s><br>
+        Oversized Cargo Shirt
+        </div>
+    </div>
+    </div>
+    <div class="div1 img" >
+      <span class="txt-dis">30%</span>
+      <img src="https://zandokh.com/image/cache/catalog/products/2024-01/2112311002/Basic-Trouser%20(8)-cr-450x672.jpg" alt="">
+      <div class="text">
+        <span>
+          US $7.98US</span> 
+        <s> U$26.59
+        </s><br>
+        Basic Trousers
+        </div>
+    </div>
+  </article>
+    <div class="img">
+      <span class="txt-dis">30%</span>
+      <img src="https://zandokh.com/image/cache/catalog/products/2024-09/2122406643%20Replace/Regular%20Fit%20Shirts%20(3)-cr-450x672.jpg" alt="">
+      <span class="text-zando">TEN 11</span>
+    </div>
+    
+
+    </div>
+  </body>
+</html>
